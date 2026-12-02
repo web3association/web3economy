@@ -10,4 +10,4 @@
 
 ## Resources
 
-* [Money](https://money.web3economy.io)
+* [Economy2](https://economy2.org/)
